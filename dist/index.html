@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>找机场 2026：新手入门、客户端配置与排障手册 - 找机场</title>
+  <meta name="description" content="从零开始选机场：先看风险等级与试用成本，再配对 Clash / Shadowrocket 客户端与常见排障方案。 本站提供找机场公开参数对比、风险评估、通用客户端配置与排障指南，所有数据标注核对日期与来源，不含主观测速，以官网结算页为准。 本站提供找机场公开参数对比、风险评估、通用客户端配置与排障指南，所有数据标注" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta property="og:title" content="找机场 2026：新手入门、客户端配置与排障手册 - 找机场" />
+  <meta property="og:description" content="从零开始选机场：先看风险等级与试用成本，再配对 Clash / Shadowrocket 客户端与常见排障方案。 本站提供找机场公开参数对比、风险评估、通用客户端配置与排障指南，所有数据标注核对日期与来源，不含主观测速，以官网结算页为准。 本站提供找机场公开参数对比、风险评估、通用客户端配置与排障指南，所有数据标注" />
+  <meta name="twitter:title" content="找机场 2026：新手入门、客户端配置与排障手册 - 找机场" />
+  <meta name="twitter:description" content="从零开始选机场：先看风险等级与试用成本，再配对 Clash / Shadowrocket 客户端与常见排障方案。 本站提供找机场公开参数对比、风险评估、通用客户端配置与排障指南，所有数据标注核对日期与来源，不含主观测速，以官网结算页为准。 本站提供找机场公开参数对比、风险评估、通用客户端配置与排障指南，所有数据标注" />
+  
+  <link rel="canonical" href="https://zjichang.mom/" />
+  <link rel="alternate" type="application/rss+xml" title="找机场 RSS" href="/feed.xml" />
+  <link rel="stylesheet" href="/assets/style.css" />
+  <style>:root{--primary:#4f46e5;--primary-hover:#4338ca;--accent:#eef2ff;--bg:#f8fafc;}.container{max-width:920px}.btn,.badge{border-radius:999px}.top-rec-box{border-left-width:6px;border-radius:12px;background:linear-gradient(135deg,#eef2ff,#ffffff)}</style>
+  
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"找机场","url":"https://zjichang.mom"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"找机场","url":"https://zjichang.mom","potentialAction":{"@type":"SearchAction","target":"https://zjichang.mom/search/?q={search_term_string}","query-input":"required name=search_term_string"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"找机场 主推机场清单","itemListElement":[{"@type":"ListItem","position":1,"name":"神行加速","url":"https://zjichang.mom/reviews/shenxing-jiasu/"},{"@type":"ListItem","position":2,"name":"大佬云","url":"https://zjichang.mom/reviews/dalaoyun/"},{"@type":"ListItem","position":3,"name":"榴莲云","url":"https://zjichang.mom/reviews/liulianyun/"},{"@type":"ListItem","position":4,"name":"云界线","url":"https://zjichang.mom/reviews/yunjiexian/"},{"@type":"ListItem","position":5,"name":"闪电鼠","url":"https://zjichang.mom/reviews/shandianshu/"},{"@type":"ListItem","position":6,"name":"环球梯","url":"https://zjichang.mom/reviews/huanqiuti/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"为什么本站不设速度排行榜？","acceptedAnswer":{"@type":"Answer","text":"网络速度高度依赖本地运营商、所在城市与晚高峰时段，单次测速无法代表所有用户的真实体验。"}},{"@type":"Question","name":"参数指数高就一定适合我吗？","acceptedAnswer":{"@type":"Answer","text":"不一定，建议结合预算、设备数与客户端需求在一对一对比中筛选。"}}]}</script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="site-logo">找机场</a>
+      <nav class="desktop-nav" aria-label="主导航">
+        <a href="/" aria-current="page" class="nav-link active">首页 / 推荐</a><a href="/ranking/" class="nav-link">排行榜</a><a href="/reviews/" class="nav-link">评测</a><a href="/providers/" class="nav-link">品牌库</a><a href="/compare/" class="nav-link">对比</a>
+        <div class="mega-wrap">
+          <button type="button" class="nav-link mega-btn" aria-expanded="false" aria-controls="mega-menu">教程与知识 ▾</button>
+          <div id="mega-menu" class="mega-menu" hidden>
+      <div class="mega-col">
+        <a href="/recommend/" class="mega-title">选机场</a>
+        <div class="mega-links"><a href="/recommend/">分类推荐</a><a href="/guides/">选购指南</a></div>
+      </div>
+      <div class="mega-col">
+        <a href="/clients/" class="mega-title">学会用</a>
+        <div class="mega-links"><a href="/clients/">客户端教程</a><a href="/network/">线路与节点</a><a href="/ai/">AI 工具</a></div>
+      </div>
+      <div class="mega-col">
+        <a href="/issues/" class="mega-title">出问题</a>
+        <div class="mega-links"><a href="/issues/">问题诊断</a><a href="/wiki/">知识库</a></div>
+      </div></div>
+        </div>
+        <a href="/search/" class="nav-link">搜索</a>
+      </nav>
+      <button type="button" class="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-drawer" aria-label="打开菜单">菜单</button>
+    </div>
+    <div id="mobile-drawer" class="mobile-drawer" hidden>
+      <div class="mobile-drawer-inner">
+        <div class="mobile-group"><strong>核心入口</strong><a href="/" aria-current="page" class="nav-link active">首页 / 推荐</a><a href="/ranking/" class="nav-link">排行榜</a><a href="/reviews/" class="nav-link">评测</a><a href="/providers/" class="nav-link">品牌库</a><a href="/compare/" class="nav-link">对比</a><a href="/search/" class="nav-link">搜索</a></div>
+        
+      <div class="mega-col">
+        <a href="/recommend/" class="mega-title">选机场</a>
+        <div class="mega-links"><a href="/recommend/">分类推荐</a><a href="/guides/">选购指南</a></div>
+      </div>
+      <div class="mega-col">
+        <a href="/clients/" class="mega-title">学会用</a>
+        <div class="mega-links"><a href="/clients/">客户端教程</a><a href="/network/">线路与节点</a><a href="/ai/">AI 工具</a></div>
+      </div>
+      <div class="mega-col">
+        <a href="/issues/" class="mega-title">出问题</a>
+        <div class="mega-links"><a href="/issues/">问题诊断</a><a href="/wiki/">知识库</a></div>
+      </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    
+    
+    <nav class="toc" aria-label="页内目录"><strong>页内目录</strong><ul><li><a href="#concepts">四个核心概念</a></li><li><a href="#checklist">付款前核对五件事</a></li><li><a href="#featured">主推清单（6 家）</a></li><li><a href="#all-specs">全部实体规格总表</a></li><li><a href="#all-plans">全部套餐明细表</a></li><li><a href="#rankings-preview">榜单速览</a></li><li><a href="#algorithm">参数指数算法与算例</a></li><li><a href="#tiers">梯队划分</a></li><li><a href="#by-topic">专题推荐入口</a></li><li><a href="#pitfalls">常见避坑指南</a></li><li><a href="#faq">常见问题</a></li></ul></nav>
+    
+  <div class="notice"><strong>新手 3 步选机场：</strong>① 先选低风险且支持月付的品牌 → ② 导入 Clash / Shadowrocket → ③ 晚高峰实测一周再续费。</div><h1>找机场 2026：新手入门、客户端配置与排障手册</h1><p class="lead">【新手手册版】从零开始找机场：先看风险等级与月付试用，再配对 Clash / Shadowrocket 客户端。</p>
+  <h2 id="sec-1">零基础必读：四个常用词</h2><p>刚入门不用被专业术语吓到：机场就是提供线路的服务商，节点是具体的服务器，订阅链接用来一键导入配置，客户端则是你在电脑或手机上打开的软件。</p>
+<h2 id="sec-2">新手防踩坑五步法</h2><p>第一步：只买月付不买年付；第二步：看清是不是老牌低风险；第三步：问清有没有高倍率节点；第四步：确认支持通用软件；第五步：晚高峰实测满七天。</p>
+<h2 id="featured">主推清单（6 家）</h2><div class="card-grid">
+    <div class="card">
+      <h3 id="sec-3"><a href="/reviews/shenxing-jiasu/">神行加速</a>（参数指数 94/100 · 风险低）</h3>
+      <p>神行加速（2026-12-05核验）提供年付特惠（¥96/年，60GB/月）与多档周期套餐，月付 ¥19.88 起（8折券 sx0077），另设 100GB–555GB 一次性不限时流量包。</p>
+      <p><strong>线路：</strong>专线（） · <strong>客户端：</strong>支持通用客户端 · <strong>资料日期：</strong>2026-12-05（2 个来源）</p>
+      <p><strong>优点：</strong></p>
+      <p><strong>缺点：</strong></p>
+      <p><a href="/reviews/shenxing-jiasu/">查看完整评测 →</a> · <a href="/go/shenxing-jiasu/" rel="sponsored nofollow">官网入口</a></p>
+    </div>
+    <div class="card">
+      <h3 id="sec-4"><a href="/reviews/dalaoyun/">大佬云</a>（参数指数 94/100 · 风险低）</h3>
+      <p>大佬云（2026-12-05核验）支持年付活动包（¥96/年，60GB/月）及月付 ¥19.99 起多档套餐（8折券 dly88 限月付），并提供 200GB/500GB 不限时随心包。</p>
+      <p><strong>线路：</strong>专线（） · <strong>客户端：</strong>支持通用客户端 · <strong>资料日期：</strong>2026-12-05（2 个来源）</p>
+      <p><strong>优点：</strong></p>
+      <p><strong>缺点：</strong></p>
+      <p><a href="/reviews/dalaoyun/">查看完整评测 →</a> · <a href="/go/dalaoyun/" rel="sponsored nofollow">官网入口</a></p>
+    </div>
+    <div class="card">
+      <h3 id="sec-5"><a href="/reviews/liulianyun/">榴莲云</a>（参数指数 94/100 · 风险低）</h3>
+      <p>榴莲云（2026-12-05核验）含金枕小包年付特惠（¥96/年，60GB/月）与 140GB–800GB 月付套餐（月付 ¥24 起，8折券 ll88），另有 100GB/500GB 终身不限时包。</p>
+      <p><strong>线路：</strong>专线（） · <strong>客户端：</strong>支持通用客户端 · <strong>资料日期：</strong>2026-12-05（2 个来源）</p>
+      <p><strong>优点：</strong></p>
+      <p><strong>缺点：</strong></p>
+      <p><a href="/reviews/liulianyun/">查看完整评测 →</a> · <a href="/go/liulianyun/" rel="sponsored nofollow">官网入口</a></p>
+    </div>
+    <div class="card">
+      <h3 id="sec-6"><a href="/reviews/yunjiexian/">云界线</a>（参数指数 91/100 · 风险低）</h3>
+      <p>云界线（2026-12-05核验）提供年付特惠（¥96/年，60GB/月）与 ¥19.88 起周期套餐（8折券 yjx888），以及 50GB/100GB/200GB/500GB 四档一次性不限时流量包。</p>
+      <p><strong>线路：</strong>专线（） · <strong>客户端：</strong>支持通用客户端 · <strong>资料日期：</strong>2026-12-05（2 个来源）</p>
+      <p><strong>优点：</strong></p>
+      <p><strong>缺点：</strong></p>
+      <p><a href="/reviews/yunjiexian/">查看完整评测 →</a> · <a href="/go/yunjiexian/" rel="sponsored nofollow">官网入口</a></p>
+    </div>
+    <div class="card">
+      <h3 id="sec-7"><a href="/reviews/shandianshu/">闪电鼠</a>（参数指数 91/100 · 风险低）</h3>
+      <p>闪电鼠（2026-12-05核验）提供 ¥96/年 限时钜惠小包与 ¥19.88 起月付套餐（8折券 sd88 仅限月付），每 30 天重置，另有 200GB/500GB 一次性不限时流量包。</p>
+      <p><strong>线路：</strong>专线（） · <strong>客户端：</strong>支持通用客户端 · <strong>资料日期：</strong>2026-12-05（2 个来源）</p>
+      <p><strong>优点：</strong></p>
+      <p><strong>缺点：</strong></p>
+      <p><a href="/reviews/shandianshu/">查看完整评测 →</a> · <a href="/go/shandianshu/" rel="sponsored nofollow">官网入口</a></p>
+    </div>
+    <div class="card">
+      <h3 id="sec-8"><a href="/reviews/huanqiuti/">环球梯</a>（参数指数 91/100 · 风险低）</h3>
+      <p>环球梯（2026-12-05核验）覆盖 ¥96/年 学生套餐至 1.2TB 极客版（月付 ¥19 起，8折券 HQ66），并提供 30GB 永久备用包及 80GB/400GB/1TB 按量流量包。</p>
+      <p><strong>线路：</strong>专线（） · <strong>客户端：</strong>支持通用客户端 · <strong>资料日期：</strong>2026-12-05（2 个来源）</p>
+      <p><strong>优点：</strong></p>
+      <p><strong>缺点：</strong></p>
+      <p><a href="/reviews/huanqiuti/">查看完整评测 →</a> · <a href="/go/huanqiuti/" rel="sponsored nofollow">官网入口</a></p>
+    </div></div>
+<h2 id="sec-9">不同设备装什么软件</h2><p>全站 19 家支持通用软件：Windows 和 Mac 装 Clash Verge Rev，iPhone 装小火箭 Shadowrocket，安卓装 v2rayNG。</p>
+<h2 id="sec-10">家里宽带不同怎么选</h2><p>电信和移动用户晚上容易卡，尽量选带专线的；联通用户一般比较顺畅，按自己预算挑就行。</p>
+<h2 id="sec-11">稳妥的“一主一备”用法</h2><p>平时用一家稳定的月付当主力，再花十几块钱备一个备用号，遇到故障一秒切换。</p>
+<h2 id="quick-compare">15 家机场快速比较</h2><div class="table-wrap"><table><thead><tr><th>品牌</th><th>参数指数</th><th>风险</th><th>主推套餐</th><th>最低月均</th><th>每 GB</th><th>操作</th></tr></thead><tbody>
+      <tr>
+        <td><a href="/reviews/shenxing-jiasu/"><strong>神行加速</strong></a></td>
+        <td>94</td>
+        <td>低</td>
+        <td>神行-年付特惠版（¥96/year）</td>
+        <td>¥8</td>
+        <td>¥0.133/GB</td>
+        <td><a href="/reviews/shenxing-jiasu/">评测</a> · <a href="/go/shenxing-jiasu/" rel="sponsored nofollow">官网</a></td>
+      </tr>
+      <tr>
+        <td><a href="/reviews/dalaoyun/"><strong>大佬云</strong></a></td>
+        <td>94</td>
+        <td>低</td>
+        <td>年付活动包（¥96/year）</td>
+        <td>¥8</td>
+        <td>¥0.133/GB</td>
+        <td><a href="/reviews/dalaoyun/">评测</a> · <a href="/go/dalaoyun/" rel="sponsored nofollow">官网</a></td>
+      </tr>
+      <tr>
+        <td><a href="/reviews/liulianyun/"><strong>榴莲云</strong></a></td>
+        <td>94</td>
+        <td>低</td>
+        <td>金枕小包·年付特惠版（¥96/year）</td>
+        <td>¥8</td>
+        <td>¥0.133/GB</td>
+        <td><a href="/reviews/liulianyun/">评测</a> · <a href="/go/liulianyun/" rel="sponsored nofollow">官网</a></td>
+      </tr>
+      <tr>
+        <td><a href="/reviews/yunjiexian/"><strong>云界线</strong></a></td>
+        <td>91</td>
+        <td>低</td>
+        <td>云界线-年付特惠版（¥96/year）</td>
+        <td>¥8</td>
+        <td>¥0.133/GB</td>
+        <td><a href="/reviews/yunjiexian/">评测</a> · <a href="/go/yunjiexian/" rel="sponsored nofollow">官网</a></td>
+      </tr>
+      <tr>
+        <td><a href="/reviews/huanqiuti/"><strong>环球梯</strong></a></td>
+        <td>91</td>
+        <td>低</td>
+        <td>环球学生套餐（¥96/year）</td>
+        <td>¥8</td>
+        <td>¥0.133/GB</td>
+        <td><a href="/reviews/huanqiuti/">评测</a> · <a href="/go/huanqiuti/" rel="sponsored nofollow">官网</a></td>
+      </tr>
+      <tr>
+        <td><a href="/reviews/shandianshu/"><strong>闪电鼠</strong></a></td>
+        <td>91</td>
+        <td>低</td>
+        <td>限时钜惠小包（¥96/year）</td>
+        <td>¥8</td>
+        <td>¥0.133/GB</td>
+        <td><a href="/reviews/shandianshu/">评测</a> · <a href="/go/shandianshu/" rel="sponsored nofollow">官网</a></td>
+      </tr>
+      <tr>
+        <td><a href="/reviews/blinkload/"><strong>Blinkload</strong></a></td>
+        <td>83</td>
+        <td>低</td>
+        <td>参考月付（¥30/month）</td>
+        <td>¥30</td>
+        <td>¥0.2/GB</td>
+        <td><a href="/reviews/blinkload/">评测</a> · <a href="/go/blinkload/" rel="sponsored nofollow">官网</a></td>
+      </tr>
+      <tr>
+        <td><a href="/reviews/jilianyun/"><strong>极连云</strong></a></td>
+        <td>82</td>
+        <td>低</td>
+        <td>限时年付套餐体验（¥96/year）</td>
+        <td>¥8</td>
+        <td>¥0.133/GB</td>
+        <td><a href="/reviews/jilianyun/">评测</a> · <a href="/go/jilianyun/" rel="sponsored nofollow">官网</a></td>
+      </tr>
+      <tr>
+        <td><a href="/reviews/feiv/"><strong>飞V</strong></a></td>
+        <td>82</td>
+        <td>低</td>
+        <td>FlyV 会员 - 年付标准轻量版（¥99/year）</td>
+        <td>¥8.25</td>
+        <td>¥0.127/GB</td>
+        <td><a href="/reviews/feiv/">评测</a> · <a href="/go/feiv/" rel="sponsored nofollow">官网</a></td>
+      </tr>
+      <tr>
+        <td><a href="/reviews/shanyue/"><strong>闪跃</strong></a></td>
+        <td>82</td>
+        <td>低</td>
+        <td>闪跃年付版（¥96/year）</td>
+        <td>¥8</td>
+        <td>¥0.133/GB</td>
+        <td><a href="/reviews/shanyue/">评测</a> · <a href="/go/shanyue/" rel="sponsored nofollow">官网</a></td>
+      </tr>
+      <tr>
+        <td><a href="/reviews/lingdongyun/"><strong>灵动云</strong></a></td>
+        <td>82</td>
+        <td>低</td>
+        <td>灵动·穿云（¥99/year）</td>
+        <td>¥8.25</td>
+        <td>¥0.118/GB</td>
+        <td><a href="/reviews/lingdongyun/">评测</a> · <a href="/go/lingdongyun/" rel="sponsored nofollow">官网</a></td>
+      </tr>
+      <tr>
+        <td><a href="/reviews/yizhi-hongxing/"><strong>一枝红杏</strong></a></td>
+        <td>80</td>
+        <td>低</td>
+        <td>参考月付（¥20/month）</td>
+        <td>¥20</td>
+        <td>¥0.2/GB</td>
+        <td><a href="/reviews/yizhi-hongxing/">评测</a> · <a href="/go/yizhi-hongxing/" rel="sponsored nofollow">官网</a></td>
+      </tr>
+      <tr>
+        <td><a href="/reviews/wgetcloud/"><strong>WgetCloud</strong></a></td>
+        <td>77</td>
+        <td>低</td>
+        <td>参考月付（¥35/month）</td>
+        <td>¥35</td>
+        <td>¥0.25/GB</td>
+        <td><a href="/reviews/wgetcloud/">评测</a> · <a href="/go/wgetcloud/" rel="sponsored nofollow">官网</a></td>
+      </tr>
+      <tr>
+        <td><a href="/reviews/glados/"><strong>GLaDOS</strong></a></td>
+        <td>77</td>
+        <td>低</td>
+        <td>参考月付（¥25/month）</td>
+        <td>¥25</td>
+        <td>¥0.25/GB</td>
+        <td><a href="/reviews/glados/">评测</a> · <a href="/go/glados/" rel="sponsored nofollow">官网</a></td>
+      </tr>
+      <tr>
+        <td><a href="/reviews/guangsuyun/"><strong>光速云</strong></a></td>
+        <td>70</td>
+        <td>低</td>
+        <td>致敬斯诺克147永久C套餐（¥147/month）</td>
+        <td>¥8.25</td>
+        <td>¥0.595/GB</td>
+        <td><a href="/reviews/guangsuyun/">评测</a> · <a href="/go/guangsuyun/" rel="sponsored nofollow">官网</a></td>
+      </tr>
+      <tr>
+        <td><a href="/reviews/yinxingren/"><strong>隐形人</strong></a></td>
+        <td>69</td>
+        <td>低</td>
+        <td>隐形人 白银纪元（¥24/month）</td>
+        <td>¥24</td>
+        <td>¥0.167/GB</td>
+        <td><a href="/reviews/yinxingren/">评测</a> · <a href="/go/yinxingren/" rel="sponsored nofollow">官网</a></td>
+      </tr>
+      <tr>
+        <td><a href="/reviews/tiziyun/"><strong>梯子云</strong></a></td>
+        <td>69</td>
+        <td>低</td>
+        <td>初阶网络·基础视界（¥25/month）</td>
+        <td>¥25</td>
+        <td>¥0.2/GB</td>
+        <td><a href="/reviews/tiziyun/">评测</a> · <a href="/go/tiziyun/" rel="sponsored nofollow">官网</a></td>
+      </tr>
+      <tr>
+        <td><a href="/reviews/muguang/"><strong>幕光加速</strong></a></td>
+        <td>69</td>
+        <td>低</td>
+        <td>暮光·基础版（¥20/month）</td>
+        <td>¥20</td>
+        <td>¥0.167/GB</td>
+        <td><a href="/reviews/muguang/">评测</a> · <a href="/go/muguang/" rel="sponsored nofollow">官网</a></td>
+      </tr>
+      <tr>
+        <td><a href="/reviews/langwang/"><strong>浪网</strong></a></td>
+        <td>66</td>
+        <td>低</td>
+        <td>浪网 入门（¥30/month）</td>
+        <td>¥30</td>
+        <td>¥0.2/GB</td>
+        <td><a href="/reviews/langwang/">评测</a> · <a href="/go/langwang/" rel="sponsored nofollow">官网</a></td>
+      </tr></tbody></table></div><p><a href="/compare/">进入一对一对比总览 →</a></p>
+<h2 id="tiers">梯队划分</h2><ul><li><strong>第一梯队（19 家，风险低，可直接当主力）：</strong><a href="/reviews/shenxing-jiasu/">神行加速</a>、<a href="/reviews/dalaoyun/">大佬云</a>、<a href="/reviews/liulianyun/">榴莲云</a>、<a href="/reviews/yunjiexian/">云界线</a>、<a href="/reviews/huanqiuti/">环球梯</a>、<a href="/reviews/shandianshu/">闪电鼠</a>、<a href="/reviews/blinkload/">Blinkload</a>、<a href="/reviews/jilianyun/">极连云</a>、<a href="/reviews/feiv/">飞V</a>、<a href="/reviews/shanyue/">闪跃</a>、<a href="/reviews/lingdongyun/">灵动云</a>、<a href="/reviews/yizhi-hongxing/">一枝红杏</a>、<a href="/reviews/wgetcloud/">WgetCloud</a>、<a href="/reviews/glados/">GLaDOS</a>、<a href="/reviews/guangsuyun/">光速云</a>、<a href="/reviews/yinxingren/">隐形人</a>、<a href="/reviews/tiziyun/">梯子云</a>、<a href="/reviews/muguang/">幕光加速</a>、<a href="/reviews/langwang/">浪网</a></li><li><strong>第二梯队（0 家，风险中，先买一个周期验证）：</strong>暂无</li><li><strong>第三梯队（0 家，风险高，只当备用）：</strong>暂无</li></ul><p><a href="/tier-list/">查看完整天梯榜 →</a></p>
+
+  <h2 id="per-brand">逐家点评与独立套餐表（全部 19 家）</h2>
+  
+    <div class="card">
+      <h3 id="sec-12"><a href="/reviews/shenxing-jiasu/">神行加速</a>（参数指数 94/100 · 低风险）</h3>
+      <p>神行加速（2026-12-05核验）提供年付特惠（¥96/年，60GB/月）与多档周期套餐，月付 ¥19.88 起（8折券 sx0077），另设 100GB–555GB 一次性不限时流量包。</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>套餐</th><th>价格</th><th>周期</th><th>流量</th><th>折合每月</th><th>每 GB</th></tr></thead>
+        <tbody><tr><td>神行-年付特惠版</td><td>¥96</td><td>year</td><td>60 GB</td><td>¥8</td><td>¥0.133</td></tr><tr><td>神行·性价比包</td><td>¥19.88</td><td>month</td><td>100 GB</td><td>¥19.88</td><td>¥0.199</td></tr><tr><td>神行·基础包</td><td>¥24.88</td><td>month</td><td>150 GB</td><td>¥24.88</td><td>¥0.166</td></tr><tr><td>神行·进阶包</td><td>¥38.88</td><td>month</td><td>300 GB</td><td>¥38.88</td><td>¥0.13</td></tr><tr><td>神行·尊享包</td><td>¥68.88</td><td>month</td><td>666 GB</td><td>¥68.88</td><td>¥0.103</td></tr><tr><td>神行·不限时小包</td><td>¥99</td><td>month</td><td>100 GB</td><td>¥99</td><td>¥0.99</td></tr><tr><td>神行·不限时大包</td><td>¥298</td><td>month</td><td>333 GB</td><td>¥298</td><td>¥0.895</td></tr><tr><td>神行·不限时至尊包</td><td>¥489</td><td>month</td><td>555 GB</td><td>¥489</td><td>¥0.881</td></tr></tbody>
+      </table></div>
+      <p><a href="/reviews/shenxing-jiasu/">查看 神行加速 完整评测 →</a> · <a href="/go/shenxing-jiasu/" rel="sponsored nofollow">官网入口</a></p>
+    </div>
+    <div class="card">
+      <h3 id="sec-13"><a href="/reviews/dalaoyun/">大佬云</a>（参数指数 94/100 · 低风险）</h3>
+      <p>大佬云（2026-12-05核验）支持年付活动包（¥96/年，60GB/月）及月付 ¥19.99 起多档套餐（8折券 dly88 限月付），并提供 200GB/500GB 不限时随心包。</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>套餐</th><th>价格</th><th>周期</th><th>流量</th><th>折合每月</th><th>每 GB</th></tr></thead>
+        <tbody><tr><td>年付活动包</td><td>¥96</td><td>year</td><td>60 GB</td><td>¥8</td><td>¥0.133</td></tr><tr><td>财云·福利版</td><td>¥19.99</td><td>month</td><td>100 GB</td><td>¥19.99</td><td>¥0.2</td></tr><tr><td>初云·进阶版</td><td>¥25</td><td>month</td><td>150 GB</td><td>¥25</td><td>¥0.167</td></tr><tr><td>凌云·基础版</td><td>¥43</td><td>month</td><td>300 GB</td><td>¥43</td><td>¥0.143</td></tr><tr><td>御云·高级版</td><td>¥73</td><td>month</td><td>600 GB</td><td>¥73</td><td>¥0.122</td></tr><tr><td>闲云·随心包</td><td>¥268</td><td>month</td><td>200 GB</td><td>¥268</td><td>¥1.34</td></tr><tr><td>悠云·长享包</td><td>¥498</td><td>month</td><td>500 GB</td><td>¥498</td><td>¥0.996</td></tr></tbody>
+      </table></div>
+      <p><a href="/reviews/dalaoyun/">查看 大佬云 完整评测 →</a> · <a href="/go/dalaoyun/" rel="sponsored nofollow">官网入口</a></p>
+    </div>
+    <div class="card">
+      <h3 id="sec-14"><a href="/reviews/liulianyun/">榴莲云</a>（参数指数 94/100 · 低风险）</h3>
+      <p>榴莲云（2026-12-05核验）含金枕小包年付特惠（¥96/年，60GB/月）与 140GB–800GB 月付套餐（月付 ¥24 起，8折券 ll88），另有 100GB/500GB 终身不限时包。</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>套餐</th><th>价格</th><th>周期</th><th>流量</th><th>折合每月</th><th>每 GB</th></tr></thead>
+        <tbody><tr><td>金枕小包·年付特惠版</td><td>¥96</td><td>year</td><td>60 GB</td><td>¥8</td><td>¥0.133</td></tr><tr><td>小榴莲</td><td>¥24</td><td>month</td><td>140 GB</td><td>¥24</td><td>¥0.171</td></tr><tr><td>好榴莲</td><td>¥40</td><td>month</td><td>260 GB</td><td>¥40</td><td>¥0.154</td></tr><tr><td>猫山王</td><td>¥60</td><td>month</td><td>420 GB</td><td>¥60</td><td>¥0.143</td></tr><tr><td>大黑刺</td><td>¥100</td><td>month</td><td>800 GB</td><td>¥100</td><td>¥0.125</td></tr><tr><td>防腐小榴莲</td><td>¥99</td><td>month</td><td>100 GB</td><td>¥99</td><td>¥0.99</td></tr><tr><td>防腐大榴莲</td><td>¥498</td><td>month</td><td>500 GB</td><td>¥498</td><td>¥0.996</td></tr></tbody>
+      </table></div>
+      <p><a href="/reviews/liulianyun/">查看 榴莲云 完整评测 →</a> · <a href="/go/liulianyun/" rel="sponsored nofollow">官网入口</a></p>
+    </div>
+    <div class="card">
+      <h3 id="sec-15"><a href="/reviews/yunjiexian/">云界线</a>（参数指数 91/100 · 低风险）</h3>
+      <p>云界线（2026-12-05核验）提供年付特惠（¥96/年，60GB/月）与 ¥19.88 起周期套餐（8折券 yjx888），以及 50GB/100GB/200GB/500GB 四档一次性不限时流量包。</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>套餐</th><th>价格</th><th>周期</th><th>流量</th><th>折合每月</th><th>每 GB</th></tr></thead>
+        <tbody><tr><td>云界线-年付特惠版</td><td>¥96</td><td>year</td><td>60 GB</td><td>¥8</td><td>¥0.133</td></tr><tr><td>云界线·性价包</td><td>¥19.88</td><td>month</td><td>100 GB</td><td>¥19.88</td><td>¥0.199</td></tr><tr><td>云界线·基础包</td><td>¥24.88</td><td>month</td><td>150 GB</td><td>¥24.88</td><td>¥0.166</td></tr><tr><td>云界线·进阶包</td><td>¥38.88</td><td>month</td><td>300 GB</td><td>¥38.88</td><td>¥0.13</td></tr><tr><td>云界线·旗舰包</td><td>¥68.88</td><td>month</td><td>520 GB</td><td>¥68.88</td><td>¥0.132</td></tr><tr><td>云界线-50G不限时流量包</td><td>¥48.88</td><td>month</td><td>50 GB</td><td>¥48.88</td><td>¥0.978</td></tr><tr><td>云界线-100G不限时流量包</td><td>¥98.88</td><td>month</td><td>100 GB</td><td>¥98.88</td><td>¥0.989</td></tr><tr><td>云界线-200G一次性流量包</td><td>¥199</td><td>month</td><td>200 GB</td><td>¥199</td><td>¥0.995</td></tr><tr><td>云界线-尊享不限时包(500G)</td><td>¥499</td><td>month</td><td>500 GB</td><td>¥499</td><td>¥0.998</td></tr></tbody>
+      </table></div>
+      <p><a href="/reviews/yunjiexian/">查看 云界线 完整评测 →</a> · <a href="/go/yunjiexian/" rel="sponsored nofollow">官网入口</a></p>
+    </div>
+    <div class="card">
+      <h3 id="sec-16"><a href="/reviews/huanqiuti/">环球梯</a>（参数指数 91/100 · 低风险）</h3>
+      <p>环球梯（2026-12-05核验）覆盖 ¥96/年 学生套餐至 1.2TB 极客版（月付 ¥19 起，8折券 HQ66），并提供 30GB 永久备用包及 80GB/400GB/1TB 按量流量包。</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>套餐</th><th>价格</th><th>周期</th><th>流量</th><th>折合每月</th><th>每 GB</th></tr></thead>
+        <tbody><tr><td>环球学生套餐</td><td>¥96</td><td>year</td><td>60 GB</td><td>¥8</td><td>¥0.133</td></tr><tr><td>环球轻享</td><td>¥19</td><td>month</td><td>110 GB</td><td>¥19</td><td>¥0.173</td></tr><tr><td>环球畅享</td><td>¥29</td><td>month</td><td>200 GB</td><td>¥29</td><td>¥0.145</td></tr><tr><td>环球畅游</td><td>¥39</td><td>month</td><td>280 GB</td><td>¥39</td><td>¥0.139</td></tr><tr><td>环球进阶</td><td>¥52</td><td>month</td><td>420 GB</td><td>¥52</td><td>¥0.124</td></tr><tr><td>环球尊享</td><td>¥69</td><td>month</td><td>600 GB</td><td>¥69</td><td>¥0.115</td></tr><tr><td>环球极客</td><td>¥128</td><td>month</td><td>1200 GB</td><td>¥128</td><td>¥0.107</td></tr><tr><td>环球备用包</td><td>¥39</td><td>month</td><td>30 GB</td><td>¥39</td><td>¥1.3</td></tr><tr><td>环球随行包</td><td>¥86</td><td>month</td><td>80 GB</td><td>¥86</td><td>¥1.075</td></tr><tr><td>环球灵活包</td><td>¥299</td><td>month</td><td>400 GB</td><td>¥299</td><td>¥0.748</td></tr><tr><td>环球海量包</td><td>¥688</td><td>month</td><td>1000 GB</td><td>¥688</td><td>¥0.688</td></tr></tbody>
+      </table></div>
+      <p><a href="/reviews/huanqiuti/">查看 环球梯 完整评测 →</a> · <a href="/go/huanqiuti/" rel="sponsored nofollow">官网入口</a></p>
+    </div>
+    <div class="card">
+      <h3 id="sec-17"><a href="/reviews/shandianshu/">闪电鼠</a>（参数指数 91/100 · 低风险）</h3>
+      <p>闪电鼠（2026-12-05核验）提供 ¥96/年 限时钜惠小包与 ¥19.88 起月付套餐（8折券 sd88 仅限月付），每 30 天重置，另有 200GB/500GB 一次性不限时流量包。</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>套餐</th><th>价格</th><th>周期</th><th>流量</th><th>折合每月</th><th>每 GB</th></tr></thead>
+        <tbody><tr><td>限时钜惠小包</td><td>¥96</td><td>year</td><td>60 GB</td><td>¥8</td><td>¥0.133</td></tr><tr><td>闪电鼠·性价版</td><td>¥19.88</td><td>month</td><td>100 GB</td><td>¥19.88</td><td>¥0.199</td></tr><tr><td>闪电鼠·进阶版</td><td>¥24.88</td><td>month</td><td>150 GB</td><td>¥24.88</td><td>¥0.166</td></tr><tr><td>闪电鼠·疾速版</td><td>¥38.88</td><td>month</td><td>250 GB</td><td>¥38.88</td><td>¥0.156</td></tr><tr><td>闪电鼠·雷霆版</td><td>¥68.88</td><td>month</td><td>500 GB</td><td>¥68.88</td><td>¥0.138</td></tr><tr><td>闪电鼠·专线独享(200G)</td><td>¥198</td><td>month</td><td>200 GB</td><td>¥198</td><td>¥0.99</td></tr><tr><td>闪电鼠·专线独享(500G)</td><td>¥468</td><td>month</td><td>500 GB</td><td>¥468</td><td>¥0.936</td></tr></tbody>
+      </table></div>
+      <p><a href="/reviews/shandianshu/">查看 闪电鼠 完整评测 →</a> · <a href="/go/shandianshu/" rel="sponsored nofollow">官网入口</a></p>
+    </div>
+    <div class="card">
+      <h3 id="sec-18"><a href="/reviews/blinkload/">Blinkload</a>（参数指数 83/100 · 低风险）</h3>
+      <p>面向跨境办公与稳定连接场景的老牌专线机场。</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>套餐</th><th>价格</th><th>周期</th><th>流量</th><th>折合每月</th><th>每 GB</th></tr></thead>
+        <tbody><tr><td>参考月付</td><td>¥30</td><td>month</td><td>150 GB</td><td>¥30</td><td>¥0.2</td></tr></tbody>
+      </table></div>
+      <p><a href="/reviews/blinkload/">查看 Blinkload 完整评测 →</a> · <a href="/go/blinkload/" rel="sponsored nofollow">官网入口</a></p>
+    </div>
+    <div class="card">
+      <h3 id="sec-19"><a href="/reviews/jilianyun/">极连云</a>（参数指数 82/100 · 低风险）</h3>
+      <p>全 IPLC 专线接入，最高提供 2.5Gbps 速率，全节点 x1 倍率且不限同时使用客户端数量，原生 IP 解锁各大流媒体及 ChatGPT、TikTok。</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>套餐</th><th>价格</th><th>周期</th><th>流量</th><th>折合每月</th><th>每 GB</th></tr></thead>
+        <tbody><tr><td>限时年付套餐体验</td><td>¥96</td><td>year</td><td>60 GB</td><td>¥8</td><td>¥0.133</td></tr><tr><td>极连云·基础套餐</td><td>¥18</td><td>month</td><td>100 GB</td><td>¥18</td><td>¥0.18</td></tr><tr><td>极连云·进阶套餐</td><td>¥32</td><td>month</td><td>200 GB</td><td>¥32</td><td>¥0.16</td></tr><tr><td>极连云·旗舰套餐</td><td>¥61</td><td>month</td><td>500 GB</td><td>¥61</td><td>¥0.122</td></tr><tr><td>极连云·尊享套餐</td><td>¥122</td><td>month</td><td>1000 GB</td><td>¥122</td><td>¥0.122</td></tr></tbody>
+      </table></div>
+      <p><a href="/reviews/jilianyun/">查看 极连云 完整评测 →</a> · <a href="/go/jilianyun/" rel="sponsored nofollow">官网入口</a></p>
+    </div>
+    <div class="card">
+      <h3 id="sec-20"><a href="/reviews/feiv/">飞V</a>（参数指数 82/100 · 低风险）</h3>
+      <p>飞V（FlyV，2026-12-06核验）提供年付轻量版（¥99/年，65GB/月）及入门方案起多档周期套餐（月付 ¥25 起，150GB/月），最高支持 1.8TB 商业方案与 ¥680/月 原生IP独享专线，全档位不限速、不限设备。</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>套餐</th><th>价格</th><th>周期</th><th>流量</th><th>折合每月</th><th>每 GB</th></tr></thead>
+        <tbody><tr><td>FlyV 会员 - 年付标准轻量版</td><td>¥99</td><td>year</td><td>65 GB</td><td>¥8.25</td><td>¥0.127</td></tr><tr><td>FlyV 会员 - 入门方案</td><td>¥25</td><td>month</td><td>150 GB</td><td>¥25</td><td>¥0.167</td></tr><tr><td>FlyV 会员 - 进阶方案</td><td>¥50</td><td>month</td><td>380 GB</td><td>¥50</td><td>¥0.132</td></tr><tr><td>FlyV 会员 - 高端方案</td><td>¥110</td><td>month</td><td>800 GB</td><td>¥110</td><td>¥0.138</td></tr><tr><td>FlyV 会员 - 商业方案</td><td>¥190</td><td>month</td><td>1800 GB</td><td>¥190</td><td>¥0.106</td></tr><tr><td>FlyV 会员 - 原生IP·独享黄金专线</td><td>¥680</td><td>month</td><td>500 GB</td><td>¥680</td><td>¥1.36</td></tr></tbody>
+      </table></div>
+      <p><a href="/reviews/feiv/">查看 飞V 完整评测 →</a> · <a href="/go/feiv/" rel="sponsored nofollow">官网入口</a></p>
+    </div>
+    <div class="card">
+      <h3 id="sec-21"><a href="/reviews/shanyue/">闪跃</a>（参数指数 82/100 · 低风险）</h3>
+      <p>闪跃（2026-12-06核验）提供 ¥96/年 闪跃年付版（60GB/月）与 ¥180/年 高配年付版（120GB/月），周期套餐月付 ¥24 起（闪动 150GB/月），最高支持 1TB 跃迁版，全节点 x1 倍率。</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>套餐</th><th>价格</th><th>周期</th><th>流量</th><th>折合每月</th><th>每 GB</th></tr></thead>
+        <tbody><tr><td>闪跃年付版</td><td>¥96</td><td>year</td><td>60 GB</td><td>¥8</td><td>¥0.133</td></tr><tr><td>闪跃年付版（高）</td><td>¥180</td><td>year</td><td>120 GB</td><td>¥15</td><td>¥0.125</td></tr><tr><td>闪动 (Flicker)</td><td>¥24</td><td>month</td><td>150 GB</td><td>¥24</td><td>¥0.16</td></tr><tr><td>飞跃 (Leap)</td><td>¥44</td><td>month</td><td>300 GB</td><td>¥44</td><td>¥0.147</td></tr><tr><td>瞬移 (Teleport)</td><td>¥84</td><td>month</td><td>600 GB</td><td>¥84</td><td>¥0.14</td></tr><tr><td>跃迁 (Warp)</td><td>¥134</td><td>month</td><td>1000 GB</td><td>¥134</td><td>¥0.134</td></tr></tbody>
+      </table></div>
+      <p><a href="/reviews/shanyue/">查看 闪跃 完整评测 →</a> · <a href="/go/shanyue/" rel="sponsored nofollow">官网入口</a></p>
+    </div>
+    <div class="card">
+      <h3 id="sec-22"><a href="/reviews/lingdongyun/">灵动云</a>（参数指数 82/100 · 低风险）</h3>
+      <p>灵动云（2026-12-06核验）提供灵动·穿云年付特惠（¥99/年，70GB/月）及拂风起多档周期套餐（月付 ¥20 起，100GB/月），最高支持 1.5TB 凌霄版与 ¥680/月 至尊私人定制，全节点 1.0 倍率且不限设备。</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>套餐</th><th>价格</th><th>周期</th><th>流量</th><th>折合每月</th><th>每 GB</th></tr></thead>
+        <tbody><tr><td>灵动·穿云</td><td>¥99</td><td>year</td><td>70 GB</td><td>¥8.25</td><td>¥0.118</td></tr><tr><td>灵动·拂风</td><td>¥20</td><td>month</td><td>100 GB</td><td>¥20</td><td>¥0.2</td></tr><tr><td>灵动·驭浪</td><td>¥50</td><td>month</td><td>300 GB</td><td>¥50</td><td>¥0.167</td></tr><tr><td>灵动·破晓</td><td>¥100</td><td>month</td><td>700 GB</td><td>¥100</td><td>¥0.143</td></tr><tr><td>灵动·凌霄</td><td>¥180</td><td>month</td><td>1500 GB</td><td>¥180</td><td>¥0.12</td></tr><tr><td>灵动云·至尊私人定制</td><td>¥680</td><td>month</td><td>500 GB</td><td>¥680</td><td>¥1.36</td></tr></tbody>
+      </table></div>
+      <p><a href="/reviews/lingdongyun/">查看 灵动云 完整评测 →</a> · <a href="/go/lingdongyun/" rel="sponsored nofollow">官网入口</a></p>
+    </div>
+    <div class="card">
+      <h3 id="sec-23"><a href="/reviews/yizhi-hongxing/">一枝红杏</a>（参数指数 80/100 · 低风险）</h3>
+      <p>运营多年的老牌机场，支持通用客户端与多种周期套餐，适合新手作为参考。</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>套餐</th><th>价格</th><th>周期</th><th>流量</th><th>折合每月</th><th>每 GB</th></tr></thead>
+        <tbody><tr><td>参考月付</td><td>¥20</td><td>month</td><td>100 GB</td><td>¥20</td><td>¥0.2</td></tr></tbody>
+      </table></div>
+      <p><a href="/reviews/yizhi-hongxing/">查看 一枝红杏 完整评测 →</a> · <a href="/go/yizhi-hongxing/" rel="sponsored nofollow">官网入口</a></p>
+    </div>
+    <div class="card">
+      <h3 id="sec-24"><a href="/reviews/wgetcloud/">WgetCloud</a>（参数指数 77/100 · 低风险）</h3>
+      <p>主打分组限速与稳定专线的机场，界面与客户端引导较友好。</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>套餐</th><th>价格</th><th>周期</th><th>流量</th><th>折合每月</th><th>每 GB</th></tr></thead>
+        <tbody><tr><td>参考月付</td><td>¥35</td><td>month</td><td>140 GB</td><td>¥35</td><td>¥0.25</td></tr></tbody>
+      </table></div>
+      <p><a href="/reviews/wgetcloud/">查看 WgetCloud 完整评测 →</a> · <a href="/go/wgetcloud/" rel="sponsored nofollow">官网入口</a></p>
+    </div>
+    <div class="card">
+      <h3 id="sec-25"><a href="/reviews/glados/">GLaDOS</a>（参数指数 77/100 · 低风险）</h3>
+      <p>知名度较高的老牌工具型服务，提供多端客户端支持。</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>套餐</th><th>价格</th><th>周期</th><th>流量</th><th>折合每月</th><th>每 GB</th></tr></thead>
+        <tbody><tr><td>参考月付</td><td>¥25</td><td>month</td><td>100 GB</td><td>¥25</td><td>¥0.25</td></tr></tbody>
+      </table></div>
+      <p><a href="/reviews/glados/">查看 GLaDOS 完整评测 →</a> · <a href="/go/glados/" rel="sponsored nofollow">官网入口</a></p>
+    </div>
+    <div class="card">
+      <h3 id="sec-26"><a href="/reviews/guangsuyun/">光速云</a>（参数指数 70/100 · 低风险）</h3>
+      <p>光速云（2026-12-06核验）提供轻量B版（¥99/年，69GB/月）与极速A版起月付套餐（¥25/月，168GB），另设致敬斯诺克147永久C套餐（¥147 一次性 247GB），全节点 x1 倍率且不限设备数。</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>套餐</th><th>价格</th><th>周期</th><th>流量</th><th>折合每月</th><th>每 GB</th></tr></thead>
+        <tbody><tr><td>致敬斯诺克147永久C套餐</td><td>¥147</td><td>month</td><td>247 GB</td><td>¥147</td><td>¥0.595</td></tr><tr><td>光速云·轻量B版</td><td>¥99</td><td>year</td><td>69 GB</td><td>¥8.25</td><td>¥0.12</td></tr><tr><td>光速云·极速A版</td><td>¥25</td><td>month</td><td>168 GB</td><td>¥25</td><td>¥0.149</td></tr><tr><td>光速云·流光C版</td><td>¥34</td><td>month</td><td>268 GB</td><td>¥34</td><td>¥0.127</td></tr><tr><td>光速云·量子B版</td><td>¥68</td><td>month</td><td>568 GB</td><td>¥68</td><td>¥0.12</td></tr><tr><td>光速云·无界A版</td><td>¥138</td><td>month</td><td>938 GB</td><td>¥138</td><td>¥0.147</td></tr><tr><td>光速云·定制套餐</td><td>¥680</td><td>month</td><td>500 GB</td><td>¥680</td><td>¥1.36</td></tr></tbody>
+      </table></div>
+      <p><a href="/reviews/guangsuyun/">查看 光速云 完整评测 →</a> · <a href="/go/guangsuyun/" rel="sponsored nofollow">官网入口</a></p>
+    </div>
+    <div class="card">
+      <h3 id="sec-27"><a href="/reviews/yinxingren/">隐形人</a>（参数指数 69/100 · 低风险）</h3>
+      <p>采用云端多路智能优化与全链路专线架构，全节点统一 1x 计费倍率且不限在线设备数，原生 IP 解锁主流流媒体与 AI 工具。</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>套餐</th><th>价格</th><th>周期</th><th>流量</th><th>折合每月</th><th>每 GB</th></tr></thead>
+        <tbody><tr><td>隐形人 白银纪元</td><td>¥24</td><td>month</td><td>144 GB</td><td>¥24</td><td>¥0.167</td></tr><tr><td>隐形人 黄金序列</td><td>¥48</td><td>month</td><td>360 GB</td><td>¥48</td><td>¥0.133</td></tr></tbody>
+      </table></div>
+      <p><a href="/reviews/yinxingren/">查看 隐形人 完整评测 →</a> · <a href="/go/yinxingren/" rel="sponsored nofollow">官网入口</a></p>
+    </div>
+    <div class="card">
+      <h3 id="sec-28"><a href="/reviews/tiziyun/">梯子云</a>（参数指数 69/100 · 低风险）</h3>
+      <p>提供多入口智能调度与 BGP 三网优化及 IEPL 专线，全节点 1x 计费倍率、不限设备数，深度适配 ChatGPT、Claude 与 4K/8K 流媒体。</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>套餐</th><th>价格</th><th>周期</th><th>流量</th><th>折合每月</th><th>每 GB</th></tr></thead>
+        <tbody><tr><td>初阶网络·基础视界</td><td>¥25</td><td>month</td><td>125 GB</td><td>¥25</td><td>¥0.2</td></tr><tr><td>中阶加速·极清多线</td><td>¥60</td><td>month</td><td>350 GB</td><td>¥60</td><td>¥0.171</td></tr><tr><td>高阶专线·全球智联</td><td>¥110</td><td>month</td><td>750 GB</td><td>¥110</td><td>¥0.147</td></tr></tbody>
+      </table></div>
+      <p><a href="/reviews/tiziyun/">查看 梯子云 完整评测 →</a> · <a href="/go/tiziyun/" rel="sponsored nofollow">官网入口</a></p>
+    </div>
+    <div class="card">
+      <h3 id="sec-29"><a href="/reviews/muguang/">幕光加速</a>（参数指数 69/100 · 低风险）</h3>
+      <p>采用 BGP 多线智能调度与专线级出口架构，全节点 1x 流量倍率且不限在线设备，支持流媒体全解锁及 ChatGPT/Claude 等 AI 工具。</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>套餐</th><th>价格</th><th>周期</th><th>流量</th><th>折合每月</th><th>每 GB</th></tr></thead>
+        <tbody><tr><td>暮光·基础版</td><td>¥20</td><td>month</td><td>120 GB</td><td>¥20</td><td>¥0.167</td></tr><tr><td>暮光·标准版</td><td>¥40</td><td>month</td><td>240 GB</td><td>¥40</td><td>¥0.167</td></tr><tr><td>暮光·旗舰版</td><td>¥100</td><td>month</td><td>700 GB</td><td>¥100</td><td>¥0.143</td></tr><tr><td>暮光·至尊版</td><td>¥180</td><td>month</td><td>1500 GB</td><td>¥180</td><td>¥0.12</td></tr><tr><td>独享私人定制节点</td><td>¥680</td><td>month</td><td>500 GB</td><td>¥680</td><td>¥1.36</td></tr></tbody>
+      </table></div>
+      <p><a href="/reviews/muguang/">查看 幕光加速 完整评测 →</a> · <a href="/go/muguang/" rel="sponsored nofollow">官网入口</a></p>
+    </div>
+    <div class="card">
+      <h3 id="sec-30"><a href="/reviews/langwang/">浪网</a>（参数指数 66/100 · 低风险）</h3>
+      <p>WaveNet 浪网主打 BGP 多线智能调度与纯专线出口，全节点 1x 计费倍率、不限设备数，覆盖日常办公、流媒体与大流量团队需求。</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>套餐</th><th>价格</th><th>周期</th><th>流量</th><th>折合每月</th><th>每 GB</th></tr></thead>
+        <tbody><tr><td>浪网 入门</td><td>¥30</td><td>month</td><td>150 GB</td><td>¥30</td><td>¥0.2</td></tr><tr><td>浪网 进阶</td><td>¥70</td><td>month</td><td>400 GB</td><td>¥70</td><td>¥0.175</td></tr><tr><td>浪网 高端</td><td>¥120</td><td>month</td><td>800 GB</td><td>¥120</td><td>¥0.15</td></tr><tr><td>浪网 商业</td><td>¥200</td><td>month</td><td>2000 GB</td><td>¥200</td><td>¥0.1</td></tr><tr><td>浪网 定制线路包</td><td>¥680</td><td>month</td><td>500 GB</td><td>¥680</td><td>¥1.36</td></tr></tbody>
+      </table></div>
+      <p><a href="/reviews/langwang/">查看 浪网 完整评测 →</a> · <a href="/go/langwang/" rel="sponsored nofollow">官网入口</a></p>
+    </div>
+<h2 id="sec-31">新手按预算怎么挑</h2><p>只想偶尔查资料选 15 元以内（比如 浪网）；每天看视频写代码选 20 元左右（比如 神行加速）；全家多设备共用看 25 元以上（比如 大佬云）。</p>
+<h2 id="by-topic">专题推荐入口</h2><div class="card-grid"><div class="card"><h3 id="sec-32"><a href="/recommend/cheap/">便宜机场推荐</a></h3><p>筛选月均价较低、入门门槛友好的机场，适合预算有限或轻度使用。</p></div><div class="card"><h3 id="sec-33"><a href="/recommend/cost-effective/">高性价比机场推荐</a></h3><p>兼顾流量单价、线路规格与通用客户端支持度的均衡选择。</p></div><div class="card"><h3 id="sec-34"><a href="/recommend/dedicated/">专线机场推荐</a></h3><p>公开标注 IEPL / IPLC 专线或专线+中转的机场，抗干扰能力更强。</p></div><div class="card"><h3 id="sec-35"><a href="/recommend/premium/">高端稳定机场推荐</a></h3><p>适合对晚高峰稳定性、多地区节点与售后响应要求较高的用户。</p></div><div class="card"><h3 id="sec-36"><a href="/recommend/large-traffic/">大流量机场推荐</a></h3><p>适合 4K 视频、云盘同步、高频下载等大流量消耗场景。</p></div><div class="card"><h3 id="sec-37"><a href="/recommend/ai/">AI 工具专用机场推荐</a></h3><p>整理品牌资料中提及支持 ChatGPT、Claude、Gemini 的机场（以实际检测为准）。</p></div></div><p><a href="/recommend/">查看全部 18 个分类推荐 →</a></p>
+  <h2 id="rankings-preview">榜单速览</h2>
+  <ol><li><a href="/reviews/shenxing-jiasu/">神行加速</a> — 参数指数 94/100（风险：低）</li><li><a href="/reviews/dalaoyun/">大佬云</a> — 参数指数 94/100（风险：低）</li><li><a href="/reviews/liulianyun/">榴莲云</a> — 参数指数 94/100（风险：低）</li><li><a href="/reviews/yunjiexian/">云界线</a> — 参数指数 91/100（风险：低）</li><li><a href="/reviews/huanqiuti/">环球梯</a> — 参数指数 91/100（风险：低）</li></ol>
+  <p><a href="/ranking/">查看全部完整排行榜 →</a></p>
+  <h2 id="algorithm">参数指数算法与完整算例</h2>
+  <p>以当前最高分 <strong>神行加速</strong>（94 分）为例：线路 30 + 年限 20 + 试用 12 + 单价 15 + 设备客户端 10 + 灵活保障 7。<a href="/methodology/">查看完整评分方法 →</a></p>
+  <h2 id="faq">常见问题</h2>
+  <details><summary><strong>为什么本站不设速度排行榜？</strong></summary><p>网络速度高度依赖本地运营商、所在城市与晚高峰时段，单次测速无法代表所有用户的真实体验。</p></details>
+  <details><summary><strong>参数指数高就一定适合我吗？</strong></summary><p>不一定，建议结合预算、设备数与通用客户端需求在一对一对比中筛选。</p></details>
+  <details><summary><strong>年付折算价和月付原价有什么区别？</strong></summary><p>年付折算价需要一次性预付一年费用，不可与月付试错成本直接对比。</p></details>
+  <details><summary><strong>为什么部分 AI 与流媒体项目标为“未检测”？</strong></summary><p>未做统一实测的项目不编造解锁结论，实际可用性取决于出口 IP 与目标平台风控规则。</p></details>
+  
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+      <div class="footer-col">
+        <h3 id="sec-38">分类推荐</h3>
+        <div class="footer-links"><a href="/recommend/cheap/">便宜机场推荐</a><a href="/recommend/cost-effective/">高性价比机场推荐</a><a href="/recommend/dedicated/">专线机场推荐</a><a href="/recommend/premium/">高端稳定机场推荐</a><a href="/recommend/large-traffic/">大流量机场推荐</a><a href="/recommend/" class="footer-all">全部分类 →</a></div>
+      </div>
+      <div class="footer-col">
+        <h3 id="sec-39">机场评测</h3>
+        <div class="footer-links"><a href="/reviews/shenxing-jiasu/">神行加速</a><a href="/reviews/dalaoyun/">大佬云</a><a href="/reviews/liulianyun/">榴莲云</a><a href="/reviews/yunjiexian/">云界线</a><a href="/reviews/shandianshu/">闪电鼠</a><a href="/reviews/" class="footer-all">全部评测 →</a></div>
+      </div>
+      <div class="footer-col">
+        <h3 id="sec-40">选购指南</h3>
+        <div class="footer-links"><a href="/guides/hb-guides-1/">新手选购指南避坑与配置手册（1）</a><a href="/guides/hb-guides-2/">新手选购指南避坑与配置手册（2）</a><a href="/guides/hb-guides-3/">新手选购指南避坑与配置手册（3）</a><a href="/guides/hb-guides-4/">新手选购指南避坑与配置手册（4）</a><a href="/guides/" class="footer-all">全部指南 →</a></div>
+      </div>
+      <div class="footer-col">
+        <h3 id="sec-41">知识库</h3>
+        <div class="footer-links"><a href="/wiki/hb-wiki-1/">新手知识库避坑与配置手册（1）</a><a href="/wiki/hb-wiki-2/">新手知识库避坑与配置手册（2）</a><a href="/wiki/hb-wiki-3/">新手知识库避坑与配置手册（3）</a><a href="/wiki/hb-wiki-4/">新手知识库避坑与配置手册（4）</a><a href="/wiki/" class="footer-all">全部知识库 →</a></div>
+      </div>
+      <div class="footer-col">
+        <h3 id="sec-42">线路与节点</h3>
+        <div class="footer-links"><a href="/network/hb-network-1/">新手线路与节点避坑与配置手册（1）</a><a href="/network/hb-network-2/">新手线路与节点避坑与配置手册（2）</a><a href="/network/hb-network-3/">新手线路与节点避坑与配置手册（3）</a><a href="/network/hb-network-4/">新手线路与节点避坑与配置手册（4）</a><a href="/network/" class="footer-all">全部线路文章 →</a></div>
+      </div>
+      <div class="footer-col">
+        <h3 id="sec-43">客户端教程</h3>
+        <div class="footer-links"><a href="/clients/hb-clients-1/">新手客户端教程避坑与配置手册（1）</a><a href="/clients/hb-clients-2/">新手客户端教程避坑与配置手册（2）</a><a href="/clients/hb-clients-3/">新手客户端教程避坑与配置手册（3）</a><a href="/clients/hb-clients-4/">新手客户端教程避坑与配置手册（4）</a><a href="/clients/" class="footer-all">全部客户端教程 →</a></div>
+      </div>
+      <div class="footer-col">
+        <h3 id="sec-44">AI 工具</h3>
+        <div class="footer-links"><a href="/ai/hb-ai-1/">新手AI 工具网络避坑与配置手册（1）</a><a href="/ai/hb-ai-2/">新手AI 工具网络避坑与配置手册（2）</a><a href="/ai/hb-ai-3/">新手AI 工具网络避坑与配置手册（3）</a><a href="/ai/hb-ai-4/">新手AI 工具网络避坑与配置手册（4）</a><a href="/ai/" class="footer-all">全部 AI 内容 →</a></div>
+      </div>
+      <div class="footer-col">
+        <h3 id="sec-45">问题诊断</h3>
+        <div class="footer-links"><a href="/issues/hb-issues-1/">新手问题诊断避坑与配置手册（1）</a><a href="/issues/hb-issues-2/">新手问题诊断避坑与配置手册（2）</a><a href="/issues/hb-issues-3/">新手问题诊断避坑与配置手册（3）</a><a href="/issues/hb-issues-4/">新手问题诊断避坑与配置手册（4）</a><a href="/issues/" class="footer-all">全部问题 →</a></div>
+      </div>
+      <div class="footer-col">
+        <h3 id="sec-46">本站</h3>
+        <div class="footer-links"><a href="/providers/">品牌库</a><a href="/ranking/">排行榜</a><a href="/tier-list/">天梯榜</a><a href="/compare/">对比</a><a href="/database/">数据报告</a><a href="/articles/">全部文章</a><a href="/search/">搜索</a><a href="/changelog/">更新记录</a><a href="/methodology/">评分方法</a><a href="/about/">关于本站</a><a href="/disclaimer/">免责声明</a><a href="/privacy/">隐私政策</a><a href="/contact/">联系与纠错</a></div>
+      </div></div>
+      <div class="footer-bottom">
+        <p>© 2026 找机场（zjichang.mom）。本站不提供任何代理或网络接入服务，仅整理公开信息。</p>
+        <p>部分链接含推广合作关系，但参数指数与风险等级按公开规则计算，不受商业合作影响。价格与套餐以服务商官网结算页为准。</p>
+        <p><a href="/feed.xml">RSS 订阅</a> · <a href="/disclaimer/">免责声明</a> · <a href="/privacy/">隐私政策</a> · <a href="/contact/">联系与纠错</a></p>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/app.js" defer></script>
+</body>
+</html>

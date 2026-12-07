@@ -1,0 +1,30 @@
+User-agent: bingbot
+Allow: /
+Disallow: /go/
+
+User-agent: Googlebot
+Allow: /
+Disallow: /go/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /go/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /go/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /go/
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: *
+Allow: /
+Disallow: /go/
+Sitemap: https://zjichang.mom/sitemap.xml

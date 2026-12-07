@@ -1,0 +1,555 @@
+[
+  {
+    "id": "shenxing",
+    "name": "神行加速",
+    "slug": "shenxing-jiasu",
+    "dataStatus": "vendor",
+    "verifiedAt": "2026-12-05",
+    "affiliateTarget": "https://wuhan01.shenxingaff.com/#/?code=WUQMrgI8",
+    "goSlug": "shenxing",
+    "couponCode": "sx0077",
+    "couponNote": "8折优惠券",
+    "iosId": "sxjs",
+    "publishStatus": "published",
+    "summary": "神行加速（2026-12-05核验）提供年付特惠（¥96/年，60GB/月）与多档周期套餐，月付 ¥19.88 起（8折券 sx0077），另设 100GB–555GB 一次性不限时流量包。",
+    "featured": true,
+    "featured_order": 1,
+    "launched_year": 2019,
+    "line_type": "dedicated",
+    "device_limit": "unlimited",
+    "clients": "supported",
+    "refund_policy": true,
+    "source_count": 2,
+    "plan_data_date": "2026-12-05"
+  },
+  {
+    "id": "dalaoyun",
+    "name": "大佬云",
+    "slug": "dalaoyun",
+    "dataStatus": "vendor",
+    "verifiedAt": "2026-12-05",
+    "affiliateTarget": "https://fugui0077.dalaoyunaff.com/#/?code=Wpfk4XD5",
+    "goSlug": "dalaoyun",
+    "couponCode": "dly88",
+    "couponNote": "8折优惠券（限月付）",
+    "iosId": "dly",
+    "publishStatus": "published",
+    "summary": "大佬云（2026-12-05核验）支持年付活动包（¥96/年，60GB/月）及月付 ¥19.99 起多档套餐（8折券 dly88 限月付），并提供 200GB/500GB 不限时随心包。",
+    "featured": true,
+    "featured_order": 2,
+    "launched_year": 2019,
+    "line_type": "dedicated",
+    "device_limit": "unlimited",
+    "clients": "supported",
+    "refund_policy": true,
+    "source_count": 2,
+    "plan_data_date": "2026-12-05"
+  },
+  {
+    "id": "yunjiexian",
+    "name": "云界线",
+    "slug": "yunjiexian",
+    "dataStatus": "vendor",
+    "verifiedAt": "2026-12-05",
+    "affiliateTarget": "https://fugui0077.yunjiexianaff.com/#/?code=FVkiFyAx",
+    "goSlug": "yunjiexian",
+    "couponCode": "yjx888",
+    "couponNote": "8折优惠券",
+    "iosId": "yjx",
+    "publishStatus": "published",
+    "summary": "云界线（2026-12-05核验）提供年付特惠（¥96/年，60GB/月）与 ¥19.88 起周期套餐（8折券 yjx888），以及 50GB/100GB/200GB/500GB 四档一次性不限时流量包。",
+    "featured": true,
+    "featured_order": 4,
+    "launched_year": 2021,
+    "line_type": "dedicated",
+    "device_limit": "unlimited",
+    "clients": "supported",
+    "refund_policy": true,
+    "source_count": 2,
+    "plan_data_date": "2026-12-05"
+  },
+  {
+    "id": "liulianyun",
+    "name": "榴莲云",
+    "slug": "liulianyun",
+    "dataStatus": "vendor",
+    "verifiedAt": "2026-12-05",
+    "affiliateTarget": "https://zyrrz.liulianyunaff.com/#/?code=Y6A1M1MN",
+    "goSlug": "liulianyun",
+    "couponCode": "ll88",
+    "couponNote": "8折券",
+    "iosId": "lly",
+    "publishStatus": "published",
+    "summary": "榴莲云（2026-12-05核验）含金枕小包年付特惠（¥96/年，60GB/月）与 140GB–800GB 月付套餐（月付 ¥24 起，8折券 ll88），另有 100GB/500GB 终身不限时包。",
+    "featured": true,
+    "featured_order": 3,
+    "launched_year": 2019,
+    "line_type": "dedicated",
+    "device_limit": "unlimited",
+    "clients": "supported",
+    "refund_policy": true,
+    "source_count": 2,
+    "plan_data_date": "2026-12-05"
+  },
+  {
+    "id": "huanqiuti",
+    "name": "环球梯",
+    "slug": "huanqiuti",
+    "dataStatus": "vendor",
+    "verifiedAt": "2026-12-05",
+    "affiliateTarget": "https://fugui0077.huanqiutiaff.com/#/?code=rJyQn4xG",
+    "goSlug": "huanqiuti",
+    "couponCode": "HQ66",
+    "couponNote": "8折优惠券",
+    "iosId": "hqt",
+    "publishStatus": "published",
+    "summary": "环球梯（2026-12-05核验）覆盖 ¥96/年 学生套餐至 1.2TB 极客版（月付 ¥19 起，8折券 HQ66），并提供 30GB 永久备用包及 80GB/400GB/1TB 按量流量包。",
+    "featured": true,
+    "featured_order": 6,
+    "launched_year": 2021,
+    "line_type": "dedicated",
+    "device_limit": "unlimited",
+    "clients": "supported",
+    "refund_policy": true,
+    "source_count": 2,
+    "plan_data_date": "2026-12-05"
+  },
+  {
+    "id": "shandianshu",
+    "name": "闪电鼠",
+    "slug": "shandianshu",
+    "dataStatus": "vendor",
+    "verifiedAt": "2026-12-05",
+    "affiliateTarget": "https://fugui0077.shandianshuaff.com/#/?code=KSByEAn9",
+    "goSlug": "shandianshu",
+    "couponCode": "sd88",
+    "couponNote": "8折券（仅限月付）",
+    "iosId": "sds",
+    "publishStatus": "published",
+    "summary": "闪电鼠（2026-12-05核验）提供 ¥96/年 限时钜惠小包与 ¥19.88 起月付套餐（8折券 sd88 仅限月付），每 30 天重置，另有 200GB/500GB 一次性不限时流量包。",
+    "featured": true,
+    "featured_order": 5,
+    "launched_year": 2021,
+    "line_type": "dedicated",
+    "device_limit": "unlimited",
+    "clients": "supported",
+    "refund_policy": true,
+    "source_count": 2,
+    "plan_data_date": "2026-12-05"
+  },
+  {
+    "id": "jilianyun",
+    "name": "极连云",
+    "slug": "jilianyun",
+    "dataStatus": "vendor",
+    "verifiedAt": "2026-12-06",
+    "affiliateTarget": "https://haozevpn.jlyvipaff.com/#/?code=hoh0D6cM",
+    "goSlug": "jilianyun",
+    "couponCode": "",
+    "couponNote": "年付 8 折 / 2 年付 7 折 / 3 年付 6 折（限时年付体验套餐除外）",
+    "iosId": "品牌资料显示支持Shadowrocket等常见客户端",
+    "publishStatus": "published",
+    "summary": "全 IPLC 专线接入，最高提供 2.5Gbps 速率，全节点 x1 倍率且不限同时使用客户端数量，原生 IP 解锁各大流媒体及 ChatGPT、TikTok。",
+    "featured": false,
+    "featured_order": 99,
+    "launched_year": 2023,
+    "line_type": "dedicated+relay",
+    "device_limit": "unlimited",
+    "clients": "supported",
+    "refund_policy": true,
+    "source_count": 2,
+    "plan_data_date": "2026-12-05"
+  },
+  {
+    "id": "guangsuyun",
+    "name": "光速云",
+    "slug": "guangsuyun",
+    "dataStatus": "vendor",
+    "verifiedAt": "2026-12-06",
+    "affiliateTarget": "https://j98j.gsyvipaff.com/#/?code=9506F5Sq",
+    "goSlug": "guangsuyun",
+    "couponCode": "",
+    "couponNote": "轻量B版/147永久C版不打折",
+    "iosId": "",
+    "publishStatus": "published",
+    "summary": "光速云（2026-12-06核验）提供轻量B版（¥99/年，69GB/月）与极速A版起月付套餐（¥25/月，168GB），另设致敬斯诺克147永久C套餐（¥147 一次性 247GB），全节点 x1 倍率且不限设备数。",
+    "featured": false,
+    "featured_order": 99,
+    "launched_year": 2023,
+    "line_type": "dedicated+relay",
+    "device_limit": "unlimited",
+    "clients": "supported",
+    "refund_policy": true,
+    "source_count": 2,
+    "plan_data_date": "2026-12-05"
+  },
+  {
+    "id": "langwang",
+    "name": "浪网",
+    "slug": "langwang",
+    "dataStatus": "vendor",
+    "verifiedAt": "2026-12-06",
+    "affiliateTarget": "https://sa.wavenetaff.com/#/?code=S0kSlULT",
+    "goSlug": "langwang",
+    "couponCode": "lw888",
+    "couponNote": "新人首单 6 折（首月仅 ¥18，年付低至 ¥9.92/月），优惠码 lw888",
+    "iosId": "lw3",
+    "publishStatus": "published",
+    "summary": "WaveNet 浪网主打 BGP 多线智能调度与纯专线出口，全节点 1x 计费倍率、不限设备数，覆盖日常办公、流媒体与大流量团队需求。",
+    "featured": false,
+    "featured_order": 99,
+    "launched_year": 2023,
+    "line_type": "relay_direct",
+    "device_limit": "unlimited",
+    "clients": "supported",
+    "refund_policy": true,
+    "source_count": 2,
+    "plan_data_date": "2026-12-05"
+  },
+  {
+    "slug": "wgetcloud",
+    "name": "WgetCloud",
+    "aliases": [],
+    "official_url": "https://wgetcloud.org",
+    "go_slug": "wgetcloud",
+    "launched_year": 2021,
+    "line_type": "dedicated",
+    "line_detail": "IEPL 专线",
+    "protocol": null,
+    "node_count": null,
+    "regions": [
+      "香港",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "device_limit": null,
+    "clients": "supported",
+    "payment": [
+      "见官网"
+    ],
+    "refund_policy": false,
+    "ai_claims": [],
+    "streaming_claims": [],
+    "plan_data_date": "2026-12-06",
+    "source_count": 1,
+    "featured": false,
+    "featured_order": 99,
+    "positioning_tags": [
+      "主流参考"
+    ],
+    "summary": "主打分组限速与稳定专线的机场，界面与客户端引导较友好。",
+    "pros": [
+      "市场知名度较高"
+    ],
+    "cons": [
+      "具体实时价格与优惠以官网结算页为准"
+    ],
+    "fits": [
+      "需要横向对比主流机场的用户"
+    ],
+    "not_fits": [
+      "未核对最新官网套餐前直接年付"
+    ],
+    "faq": [
+      {
+        "q": "WgetCloud的最新价格以哪里为准？",
+        "a": "请以服务商官网实时结算页为准。"
+      }
+    ]
+  },
+  {
+    "slug": "blinkload",
+    "name": "Blinkload",
+    "aliases": [],
+    "official_url": "#",
+    "go_slug": "blinkload",
+    "launched_year": 2019,
+    "line_type": "dedicated",
+    "line_detail": "IEPL 专线",
+    "protocol": null,
+    "node_count": null,
+    "regions": [
+      "香港",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "device_limit": null,
+    "clients": "supported",
+    "payment": [
+      "见官网"
+    ],
+    "refund_policy": false,
+    "ai_claims": [],
+    "streaming_claims": [],
+    "plan_data_date": "2026-12-06",
+    "source_count": 1,
+    "featured": false,
+    "featured_order": 99,
+    "positioning_tags": [
+      "主流参考"
+    ],
+    "summary": "面向跨境办公与稳定连接场景的老牌专线机场。",
+    "pros": [
+      "市场知名度较高"
+    ],
+    "cons": [
+      "具体实时价格与优惠以官网结算页为准"
+    ],
+    "fits": [
+      "需要横向对比主流机场的用户"
+    ],
+    "not_fits": [
+      "未核对最新官网套餐前直接年付"
+    ],
+    "faq": [
+      {
+        "q": "Blinkload的最新价格以哪里为准？",
+        "a": "请以服务商官网实时结算页为准。"
+      }
+    ]
+  },
+  {
+    "id": "yinxingren",
+    "name": "隐形人",
+    "slug": "yinxingren",
+    "dataStatus": "vendor",
+    "verifiedAt": "2026-12-06",
+    "affiliateTarget": "https://lw.invisibleaff.com/#/?code=q3MyIwlR",
+    "goSlug": "yinxingren",
+    "couponCode": "",
+    "couponNote": "无额外优惠码，直接按官网套餐周期订阅",
+    "iosId": "品牌资料显示支持Shadowrocket等常见客户端",
+    "publishStatus": "published",
+    "summary": "采用云端多路智能优化与全链路专线架构，全节点统一 1x 计费倍率且不限在线设备数，原生 IP 解锁主流流媒体与 AI 工具。",
+    "featured": false,
+    "featured_order": 99,
+    "launched_year": 2023,
+    "line_type": "relay_direct",
+    "device_limit": "unlimited",
+    "clients": "supported",
+    "refund_policy": true,
+    "source_count": 2,
+    "plan_data_date": "2026-12-05"
+  },
+  {
+    "id": "feiv",
+    "name": "飞V",
+    "slug": "feiv",
+    "dataStatus": "vendor",
+    "verifiedAt": "2026-12-06",
+    "affiliateTarget": "https://cola.flyvaff.com/#/register/?code=gxmUajhy",
+    "goSlug": "feiv",
+    "couponCode": "",
+    "couponNote": "季/半年/年付自带阶梯折扣",
+    "iosId": "",
+    "publishStatus": "published",
+    "summary": "飞V（FlyV，2026-12-06核验）提供年付轻量版（¥99/年，65GB/月）及入门方案起多档周期套餐（月付 ¥25 起，150GB/月），最高支持 1.8TB 商业方案与 ¥680/月 原生IP独享专线，全档位不限速、不限设备。",
+    "featured": false,
+    "featured_order": 99,
+    "launched_year": 2023,
+    "line_type": "dedicated+relay",
+    "device_limit": "unlimited",
+    "clients": "supported",
+    "refund_policy": true,
+    "source_count": 2,
+    "plan_data_date": "2026-12-05"
+  },
+  {
+    "id": "tiziyun",
+    "name": "梯子云",
+    "slug": "tiziyun",
+    "dataStatus": "vendor",
+    "verifiedAt": "2026-12-06",
+    "affiliateTarget": "https://hz.ladderaff.com/#/?code=oPXkik7l",
+    "goSlug": "tiziyun",
+    "couponCode": "",
+    "couponNote": "无额外优惠码，支持月付/季付/半年付/年付",
+    "iosId": "品牌资料显示支持Shadowrocket等常见客户端",
+    "publishStatus": "published",
+    "summary": "提供多入口智能调度与 BGP 三网优化及 IEPL 专线，全节点 1x 计费倍率、不限设备数，深度适配 ChatGPT、Claude 与 4K/8K 流媒体。",
+    "featured": false,
+    "featured_order": 99,
+    "launched_year": 2023,
+    "line_type": "relay_direct",
+    "device_limit": "unlimited",
+    "clients": "supported",
+    "refund_policy": true,
+    "source_count": 2,
+    "plan_data_date": "2026-12-05"
+  },
+  {
+    "slug": "glados",
+    "name": "GLaDOS",
+    "aliases": [],
+    "official_url": "https://glados.rocks",
+    "go_slug": "glados",
+    "launched_year": 2019,
+    "line_type": "dedicated+relay",
+    "line_detail": "多线中转/专线",
+    "protocol": null,
+    "node_count": null,
+    "regions": [
+      "香港",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "device_limit": null,
+    "clients": "supported",
+    "payment": [
+      "见官网"
+    ],
+    "refund_policy": false,
+    "ai_claims": [],
+    "streaming_claims": [],
+    "plan_data_date": "2026-12-06",
+    "source_count": 1,
+    "featured": false,
+    "featured_order": 99,
+    "positioning_tags": [
+      "主流参考"
+    ],
+    "summary": "知名度较高的老牌工具型服务，提供多端客户端支持。",
+    "pros": [
+      "市场知名度较高"
+    ],
+    "cons": [
+      "具体实时价格与优惠以官网结算页为准"
+    ],
+    "fits": [
+      "需要横向对比主流机场的用户"
+    ],
+    "not_fits": [
+      "未核对最新官网套餐前直接年付"
+    ],
+    "faq": [
+      {
+        "q": "GLaDOS的最新价格以哪里为准？",
+        "a": "请以服务商官网实时结算页为准。"
+      }
+    ]
+  },
+  {
+    "slug": "yizhi-hongxing",
+    "name": "一枝红杏",
+    "aliases": [],
+    "official_url": "https://order.yizhihongxing.org",
+    "go_slug": "yizhi-hongxing",
+    "launched_year": 2019,
+    "line_type": "dedicated+relay",
+    "line_detail": "专线+中转",
+    "protocol": null,
+    "node_count": null,
+    "regions": [
+      "香港",
+      "日本",
+      "新加坡",
+      "美国"
+    ],
+    "device_limit": null,
+    "clients": "supported",
+    "payment": [
+      "见官网"
+    ],
+    "refund_policy": false,
+    "ai_claims": [],
+    "streaming_claims": [],
+    "plan_data_date": "2026-12-06",
+    "source_count": 1,
+    "featured": false,
+    "featured_order": 99,
+    "positioning_tags": [
+      "主流参考"
+    ],
+    "summary": "运营多年的老牌机场，支持通用客户端与多种周期套餐，适合新手作为参考。",
+    "pros": [
+      "市场知名度较高"
+    ],
+    "cons": [
+      "具体实时价格与优惠以官网结算页为准"
+    ],
+    "fits": [
+      "需要横向对比主流机场的用户"
+    ],
+    "not_fits": [
+      "未核对最新官网套餐前直接年付"
+    ],
+    "faq": [
+      {
+        "q": "一枝红杏的最新价格以哪里为准？",
+        "a": "请以服务商官网实时结算页为准。"
+      }
+    ]
+  },
+  {
+    "id": "muguang",
+    "name": "幕光加速",
+    "slug": "muguang",
+    "dataStatus": "vendor",
+    "verifiedAt": "2026-12-06",
+    "affiliateTarget": "https://njn.twilightaff.com/#/?code=2bnmMa6o",
+    "goSlug": "muguang",
+    "couponCode": "mm88",
+    "couponNote": "新人 8 折优惠码 mm88",
+    "iosId": "mgjs",
+    "publishStatus": "published",
+    "summary": "采用 BGP 多线智能调度与专线级出口架构，全节点 1x 流量倍率且不限在线设备，支持流媒体全解锁及 ChatGPT/Claude 等 AI 工具。",
+    "featured": false,
+    "featured_order": 99,
+    "launched_year": 2023,
+    "line_type": "relay_direct",
+    "device_limit": "unlimited",
+    "clients": "supported",
+    "refund_policy": true,
+    "source_count": 2,
+    "plan_data_date": "2026-12-05"
+  },
+  {
+    "id": "shanyue",
+    "name": "闪跃",
+    "slug": "shanyue",
+    "dataStatus": "vendor",
+    "verifiedAt": "2026-12-06",
+    "affiliateTarget": "https://fugui0077.flashleapaff.com/#/?code=BrzXbgLG",
+    "goSlug": "shanyue",
+    "couponCode": "",
+    "couponNote": "季/半年/年付自带阶梯折扣",
+    "iosId": "",
+    "publishStatus": "published",
+    "summary": "闪跃（2026-12-06核验）提供 ¥96/年 闪跃年付版（60GB/月）与 ¥180/年 高配年付版（120GB/月），周期套餐月付 ¥24 起（闪动 150GB/月），最高支持 1TB 跃迁版，全节点 x1 倍率。",
+    "featured": false,
+    "featured_order": 99,
+    "launched_year": 2023,
+    "line_type": "dedicated+relay",
+    "device_limit": "unlimited",
+    "clients": "supported",
+    "refund_policy": true,
+    "source_count": 2,
+    "plan_data_date": "2026-12-05"
+  },
+  {
+    "id": "lingdongyun",
+    "name": "灵动云",
+    "slug": "lingdongyun",
+    "dataStatus": "vendor",
+    "verifiedAt": "2026-12-06",
+    "affiliateTarget": "https://fugui.lingdongaff.com/#/?code=lyfEXnqR",
+    "goSlug": "lingdongyun",
+    "couponCode": "",
+    "couponNote": "季/半年/年付自带阶梯折扣",
+    "iosId": "",
+    "publishStatus": "published",
+    "summary": "灵动云（2026-12-06核验）提供灵动·穿云年付特惠（¥99/年，70GB/月）及拂风起多档周期套餐（月付 ¥20 起，100GB/月），最高支持 1.5TB 凌霄版与 ¥680/月 至尊私人定制，全节点 1.0 倍率且不限设备。",
+    "featured": false,
+    "featured_order": 99,
+    "launched_year": 2023,
+    "line_type": "dedicated+relay",
+    "device_limit": "unlimited",
+    "clients": "supported",
+    "refund_policy": true,
+    "source_count": 2,
+    "plan_data_date": "2026-12-05"
+  }
+]

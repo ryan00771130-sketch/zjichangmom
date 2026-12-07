@@ -1,0 +1,99 @@
+brand,name,price,period,data_gb,monthly_equiv,per_gb
+shenxing-jiasu,"神行-年付特惠版",96,year,60,8,0.133
+shenxing-jiasu,"神行·性价比包",19.88,month,100,19.88,0.199
+shenxing-jiasu,"神行·基础包",24.88,month,150,24.88,0.166
+shenxing-jiasu,"神行·进阶包",38.88,month,300,38.88,0.13
+shenxing-jiasu,"神行·尊享包",68.88,month,666,68.88,0.103
+shenxing-jiasu,"神行·不限时小包",99,month,100,99,0.99
+shenxing-jiasu,"神行·不限时大包",298,month,333,298,0.895
+shenxing-jiasu,"神行·不限时至尊包",489,month,555,489,0.881
+dalaoyun,"年付活动包",96,year,60,8,0.133
+dalaoyun,"财云·福利版",19.99,month,100,19.99,0.2
+dalaoyun,"初云·进阶版",25,month,150,25,0.167
+dalaoyun,"凌云·基础版",43,month,300,43,0.143
+dalaoyun,"御云·高级版",73,month,600,73,0.122
+dalaoyun,"闲云·随心包",268,month,200,268,1.34
+dalaoyun,"悠云·长享包",498,month,500,498,0.996
+liulianyun,"金枕小包·年付特惠版",96,year,60,8,0.133
+liulianyun,"小榴莲",24,month,140,24,0.171
+liulianyun,"好榴莲",40,month,260,40,0.154
+liulianyun,"猫山王",60,month,420,60,0.143
+liulianyun,"大黑刺",100,month,800,100,0.125
+liulianyun,"防腐小榴莲",99,month,100,99,0.99
+liulianyun,"防腐大榴莲",498,month,500,498,0.996
+yunjiexian,"云界线-年付特惠版",96,year,60,8,0.133
+yunjiexian,"云界线·性价包",19.88,month,100,19.88,0.199
+yunjiexian,"云界线·基础包",24.88,month,150,24.88,0.166
+yunjiexian,"云界线·进阶包",38.88,month,300,38.88,0.13
+yunjiexian,"云界线·旗舰包",68.88,month,520,68.88,0.132
+yunjiexian,"云界线-50G不限时流量包",48.88,month,50,48.88,0.978
+yunjiexian,"云界线-100G不限时流量包",98.88,month,100,98.88,0.989
+yunjiexian,"云界线-200G一次性流量包",199,month,200,199,0.995
+yunjiexian,"云界线-尊享不限时包(500G)",499,month,500,499,0.998
+shandianshu,"限时钜惠小包",96,year,60,8,0.133
+shandianshu,"闪电鼠·性价版",19.88,month,100,19.88,0.199
+shandianshu,"闪电鼠·进阶版",24.88,month,150,24.88,0.166
+shandianshu,"闪电鼠·疾速版",38.88,month,250,38.88,0.156
+shandianshu,"闪电鼠·雷霆版",68.88,month,500,68.88,0.138
+shandianshu,"闪电鼠·专线独享(200G)",198,month,200,198,0.99
+shandianshu,"闪电鼠·专线独享(500G)",468,month,500,468,0.936
+huanqiuti,"环球学生套餐",96,year,60,8,0.133
+huanqiuti,"环球轻享",19,month,110,19,0.173
+huanqiuti,"环球畅享",29,month,200,29,0.145
+huanqiuti,"环球畅游",39,month,280,39,0.139
+huanqiuti,"环球进阶",52,month,420,52,0.124
+huanqiuti,"环球尊享",69,month,600,69,0.115
+huanqiuti,"环球极客",128,month,1200,128,0.107
+huanqiuti,"环球备用包",39,month,30,39,1.3
+huanqiuti,"环球随行包",86,month,80,86,1.075
+huanqiuti,"环球灵活包",299,month,400,299,0.748
+huanqiuti,"环球海量包",688,month,1000,688,0.688
+guangsuyun,"致敬斯诺克147永久C套餐",147,month,247,147,0.595
+guangsuyun,"光速云·轻量B版",99,year,69,8.25,0.12
+guangsuyun,"光速云·极速A版",25,month,168,25,0.149
+guangsuyun,"光速云·流光C版",34,month,268,34,0.127
+guangsuyun,"光速云·量子B版",68,month,568,68,0.12
+guangsuyun,"光速云·无界A版",138,month,938,138,0.147
+guangsuyun,"光速云·定制套餐",680,month,500,680,1.36
+feiv,"FlyV 会员 - 年付标准轻量版",99,year,65,8.25,0.127
+feiv,"FlyV 会员 - 入门方案",25,month,150,25,0.167
+feiv,"FlyV 会员 - 进阶方案",50,month,380,50,0.132
+feiv,"FlyV 会员 - 高端方案",110,month,800,110,0.138
+feiv,"FlyV 会员 - 商业方案",190,month,1800,190,0.106
+feiv,"FlyV 会员 - 原生IP·独享黄金专线",680,month,500,680,1.36
+lingdongyun,"灵动·穿云",99,year,70,8.25,0.118
+lingdongyun,"灵动·拂风",20,month,100,20,0.2
+lingdongyun,"灵动·驭浪",50,month,300,50,0.167
+lingdongyun,"灵动·破晓",100,month,700,100,0.143
+lingdongyun,"灵动·凌霄",180,month,1500,180,0.12
+lingdongyun,"灵动云·至尊私人定制",680,month,500,680,1.36
+shanyue,"闪跃年付版",96,year,60,8,0.133
+shanyue,"闪跃年付版（高）",180,year,120,15,0.125
+shanyue,"闪动 (Flicker)",24,month,150,24,0.16
+shanyue,"飞跃 (Leap)",44,month,300,44,0.147
+shanyue,"瞬移 (Teleport)",84,month,600,84,0.14
+shanyue,"跃迁 (Warp)",134,month,1000,134,0.134
+yinxingren,"隐形人 白银纪元",24,month,144,24,0.167
+yinxingren,"隐形人 黄金序列",48,month,360,48,0.133
+tiziyun,"初阶网络·基础视界",25,month,125,25,0.2
+tiziyun,"中阶加速·极清多线",60,month,350,60,0.171
+tiziyun,"高阶专线·全球智联",110,month,750,110,0.147
+muguang,"暮光·基础版",20,month,120,20,0.167
+muguang,"暮光·标准版",40,month,240,40,0.167
+muguang,"暮光·旗舰版",100,month,700,100,0.143
+muguang,"暮光·至尊版",180,month,1500,180,0.12
+muguang,"独享私人定制节点",680,month,500,680,1.36
+langwang,"浪网 入门",30,month,150,30,0.2
+langwang,"浪网 进阶",70,month,400,70,0.175
+langwang,"浪网 高端",120,month,800,120,0.15
+langwang,"浪网 商业",200,month,2000,200,0.1
+langwang,"浪网 定制线路包",680,month,500,680,1.36
+jilianyun,"限时年付套餐体验",96,year,60,8,0.133
+jilianyun,"极连云·基础套餐",18,month,100,18,0.18
+jilianyun,"极连云·进阶套餐",32,month,200,32,0.16
+jilianyun,"极连云·旗舰套餐",61,month,500,61,0.122
+jilianyun,"极连云·尊享套餐",122,month,1000,122,0.122
+yizhi-hongxing,"参考月付",20,month,100,20,0.2
+wgetcloud,"参考月付",35,month,140,35,0.25
+glados,"参考月付",25,month,100,25,0.25
+blinkload,"参考月付",30,month,150,30,0.2

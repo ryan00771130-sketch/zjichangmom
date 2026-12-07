@@ -1,0 +1,16 @@
+{
+  "domain": "zjichang.mom",
+  "url": "https://zjichang.mom",
+  "name": "找机场",
+  "year": 2026,
+  "ref_date": "2026-12-06",
+  "home_lead": "【新手手册版】从零开始找机场：先看风险等级与月付试用，再配对 Clash / Shadowrocket 客户端。",
+  "theme": {
+    "primary": "#4f46e5",
+    "primaryHover": "#4338ca",
+    "accent": "#eef2ff",
+    "bg": "#f8fafc",
+    "extraCss": ".container{max-width:920px}.btn,.badge{border-radius:999px}.top-rec-box{border-left-width:6px;border-radius:12px;background:linear-gradient(135deg,#eef2ff,#ffffff)}"
+  },
+  "layout_mode": "handbook"
+}

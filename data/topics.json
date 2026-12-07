@@ -1,0 +1,263 @@
+[
+  {
+    "slug": "cheap",
+    "title": "便宜机场推荐",
+    "summary": "筛选月均价较低、入门门槛友好的机场，适合预算有限或轻度使用。",
+    "criteria": "按最低月均价排序，优先展示入门档 ≤ 15 元的选项。",
+    "matchedBrands": [
+      "shenxing-jiasu",
+      "dalaoyun",
+      "liulianyun",
+      "yunjiexian",
+      "shandianshu",
+      "huanqiuti"
+    ]
+  },
+  {
+    "slug": "cost-effective",
+    "title": "高性价比机场推荐",
+    "summary": "兼顾流量单价、线路规格与通用客户端支持度的均衡选择。",
+    "criteria": "综合参数指数与每 GB 单价筛选。",
+    "matchedBrands": [
+      "shenxing-jiasu",
+      "dalaoyun",
+      "liulianyun",
+      "yunjiexian",
+      "shandianshu",
+      "huanqiuti",
+      "guangsuyun",
+      "jilianyun"
+    ]
+  },
+  {
+    "slug": "dedicated",
+    "title": "专线机场推荐",
+    "summary": "公开标注 IEPL / IPLC 专线或专线+中转的机场，抗干扰能力更强。",
+    "criteria": "line_type 为 dedicated 或 dedicated+relay。",
+    "matchedBrands": []
+  },
+  {
+    "slug": "premium",
+    "title": "高端稳定机场推荐",
+    "summary": "适合对晚高峰稳定性、多地区节点与售后响应要求较高的用户。",
+    "criteria": "参数指数靠前且风险等级较低。",
+    "matchedBrands": [
+      "shenxing-jiasu",
+      "dalaoyun",
+      "liulianyun",
+      "yunjiexian",
+      "shandianshu"
+    ]
+  },
+  {
+    "slug": "large-traffic",
+    "title": "大流量机场推荐",
+    "summary": "适合 4K 视频、云盘同步、高频下载等大流量消耗场景。",
+    "criteria": "包含 300GB 以上或大流量月付档位。",
+    "matchedBrands": [
+      "dalaoyun",
+      "liulianyun",
+      "yunjiexian",
+      "shandianshu",
+      "huanqiuti",
+      "guangsuyun"
+    ]
+  },
+  {
+    "slug": "ai",
+    "title": "AI 工具专用机场推荐",
+    "summary": "整理品牌资料中提及支持 ChatGPT、Claude、Gemini 的机场（以实际检测为准）。",
+    "criteria": "ai_claims 非空且支持通用客户端分流。",
+    "matchedBrands": [
+      "shenxing-jiasu",
+      "dalaoyun",
+      "liulianyun",
+      "yunjiexian",
+      "shandianshu",
+      "huanqiuti",
+      "guangsuyun",
+      "jilianyun"
+    ]
+  },
+  {
+    "slug": "payg",
+    "title": "按量付费 / 不过期机场",
+    "summary": "提供不限时流量包，适合低频使用或作为主力之外的备用线路。",
+    "criteria": "包含 non_expiring 不过期流量包。",
+    "matchedBrands": [
+      "liulianyun",
+      "yunjiexian",
+      "shandianshu",
+      "huanqiuti"
+    ]
+  },
+  {
+    "slug": "beginner",
+    "title": "新手入门机场推荐",
+    "summary": "支持月付试用、通用客户端导入简单、风险较低的入门选择。",
+    "criteria": "支持月付且支持通用客户端。",
+    "matchedBrands": [
+      "shenxing-jiasu",
+      "dalaoyun",
+      "liulianyun",
+      "yunjiexian",
+      "shandianshu",
+      "huanqiuti",
+      "guangsuyun"
+    ]
+  },
+  {
+    "slug": "stable",
+    "title": "稳定老牌机场推荐",
+    "summary": "运营年限较长、历史资料与公开来源相对完整的机场。",
+    "criteria": "按开业年限与风险等级筛选。",
+    "matchedBrands": [
+      "shenxing-jiasu",
+      "dalaoyun",
+      "liulianyun",
+      "yunjiexian",
+      "shandianshu"
+    ]
+  },
+  {
+    "slug": "clash",
+    "title": "Clash 机场推荐",
+    "summary": "原生支持 Clash Verge Rev / Clash Meta 订阅与规则分流的机场。",
+    "criteria": "clients 为 supported。",
+    "matchedBrands": [
+      "shenxing-jiasu",
+      "dalaoyun",
+      "liulianyun",
+      "yunjiexian",
+      "shandianshu",
+      "huanqiuti",
+      "guangsuyun",
+      "jilianyun",
+      "feiv",
+      "lingdongyun"
+    ]
+  },
+  {
+    "slug": "iphone",
+    "title": "iPhone / 小火箭机场推荐",
+    "summary": "支持 Shadowrocket / Stash 等 iOS 客户端一键导入订阅。",
+    "criteria": "clients 为 supported。",
+    "matchedBrands": [
+      "shenxing-jiasu",
+      "dalaoyun",
+      "liulianyun",
+      "yunjiexian",
+      "shandianshu",
+      "huanqiuti",
+      "guangsuyun",
+      "jilianyun",
+      "feiv",
+      "lingdongyun"
+    ]
+  },
+  {
+    "slug": "unlimited-devices",
+    "title": "不限设备机场推荐",
+    "summary": "适合手机、电脑、平板、路由器等多设备同时在线的家庭或个人。",
+    "criteria": "device_limit 为 unlimited 或 ≥ 5 台。",
+    "matchedBrands": [
+      "shenxing-jiasu",
+      "dalaoyun",
+      "liulianyun",
+      "yunjiexian",
+      "shandianshu",
+      "huanqiuti"
+    ]
+  },
+  {
+    "slug": "monthly",
+    "title": "月付机场推荐",
+    "summary": "支持按月付款，降低首单试错成本，用满一个月再决定是否续费。",
+    "criteria": "包含 month 周期套餐。",
+    "matchedBrands": [
+      "shenxing-jiasu",
+      "dalaoyun",
+      "liulianyun",
+      "yunjiexian",
+      "shandianshu",
+      "huanqiuti",
+      "guangsuyun",
+      "jilianyun",
+      "feiv",
+      "lingdongyun"
+    ]
+  },
+  {
+    "slug": "yearly",
+    "title": "年付优惠机场推荐",
+    "summary": "适合已通过月付验证、希望降低长期月均成本的用户。",
+    "criteria": "包含 year 周期套餐。",
+    "matchedBrands": [
+      "shenxing-jiasu",
+      "dalaoyun",
+      "liulianyun",
+      "yunjiexian",
+      "shandianshu",
+      "huanqiuti",
+      "guangsuyun",
+      "jilianyun"
+    ]
+  },
+  {
+    "slug": "streaming",
+    "title": "流媒体解锁机场推荐",
+    "summary": "品牌资料提及支持 Netflix / Disney+ / YouTube 等流媒体场景。",
+    "criteria": "streaming_claims 非空（未实测项标注未检测）。",
+    "matchedBrands": [
+      "shenxing-jiasu",
+      "dalaoyun",
+      "liulianyun",
+      "yunjiexian",
+      "shandianshu",
+      "huanqiuti",
+      "guangsuyun"
+    ]
+  },
+  {
+    "slug": "cross-border",
+    "title": "跨境办公 / TikTok 机场",
+    "summary": "适合需要多地区节点、稳定出口 IP 的跨境电商与海外社媒运营。",
+    "criteria": "节点覆盖多地区且支持通用客户端分流。",
+    "matchedBrands": [
+      "shenxing-jiasu",
+      "dalaoyun",
+      "liulianyun",
+      "yunjiexian",
+      "shandianshu",
+      "huanqiuti"
+    ]
+  },
+  {
+    "slug": "three-network",
+    "title": "三网优化机场推荐",
+    "summary": "针对电信、联通、移动三网分别优化国内入口，减少晚高峰丢包。",
+    "criteria": "线路说明含三网优化或 BGP 中转。",
+    "matchedBrands": [
+      "shenxing-jiasu",
+      "dalaoyun",
+      "liulianyun",
+      "yunjiexian",
+      "shandianshu",
+      "huanqiuti"
+    ]
+  },
+  {
+    "slug": "backup",
+    "title": "备用机场推荐",
+    "summary": "低成本月付或按量付费，用于在主力机场维护或波动时临时切换。",
+    "criteria": "试用成本低或提供不过期流量包。",
+    "matchedBrands": [
+      "yunjiexian",
+      "shandianshu",
+      "huanqiuti",
+      "guangsuyun",
+      "jilianyun",
+      "feiv"
+    ]
+  }
+]
